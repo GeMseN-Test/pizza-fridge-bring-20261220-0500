@@ -4,6 +4,9 @@
 // counts their distinct entrants in its own database. This program only
 // validates the list and copies BOUNTY.json into the output directory,
 // exactly as the grader expects. No network, no clock, stdlib only.
+// Final update before the 07:00 WIB deadline: the entrant count is read
+// again by make.fun at grading time, so this entry only has to name the
+// same two live sponsor bounties, unchanged, in BOUNTY.json.
 
 import { copyFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
